@@ -1,0 +1,5 @@
+python-telegram-bot
+tweepy
+python-dotenv
+aiofiles
+requests
